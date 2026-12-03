@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>京都旅遊手帳 2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap">
+<style>
+:root{--b:#23406B;--r:#D9482F;--y:#F2B441;--p:#E58FA6;--g:#2F7D6B;--s:#7FB9D6;--bg:#EEF4F3}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--b);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;padding:12px;max-width:560px;margin:auto}
+h1,h2,h3,p{margin:0}
+.c{background:#fff;border:1.5px solid var(--b);border-radius:16px;padding:12px;margin:10px 0}
+button,input{font:inherit;color:var(--b)}
+button{cursor:pointer}
+.btn{border:1.5px solid var(--b);background:#fff;border-radius:16px;padding:6px 12px;min-height:44px}
+.btn.on{background:var(--b);color:#fff}
+#nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+#nav button{min-height:64px;border-radius:16px;font-weight:700}
+#nav span{display:block;font-size:16px}
+.sec{display:none}.sec.on{display:block}
+.back{width:100%;margin-top:14px;min-height:56px;font-weight:700}
+#hero{background:#fff;border:1.5px solid var(--b);border-radius:16px;overflow:hidden}
+#hero svg{display:block;width:100%;height:auto}
+#cd{background:var(--b);color:#fff;border-radius:16px;padding:12px;margin:10px 0;text-align:center}
+#cd b{font-size:22px;color:var(--y)}
+.bp{border-left:10px solid var(--r)}
+.bp .row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1.5px dashed var(--b);padding:6px 0}
+.big{font-size:22px;font-weight:700}
+.days{display:flex;gap:8px;overflow-x:auto;padding:4px 0}
+.days button{flex:0 0 auto;min-width:88px;border:1.5px solid var(--b);border-radius:16px;background:#fff;padding:4px 8px;line-height:1.4}
+.days button.on{background:var(--b);color:#fff}
+#sum{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:4px 0}
+#sum .c{margin:0}
+.k-s{background:#D5E9F3;border-left:10px solid var(--s)}
+.k-f{background:#FBE7B8;border-left:10px solid var(--y)}
+.k-b{background:#F8D9E1;border-left:10px solid var(--p)}
+.k-n{background:#F1F1EC;border-left:10px solid var(--g)}
+.tr{margin:0 0 0 18px;padding:2px 10px;border-left:3px dotted var(--b)}
+.tag{display:inline-block;background:var(--r);color:#fff;border-radius:10px;padding:0 8px}
+.tm{font-weight:700}
+.it{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both;animation-delay:calc(var(--i)*60ms)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+input[type=checkbox]{width:22px;height:22px;vertical-align:-4px;accent-color:var(--g)}
+input[type=text],input[type=number]{border:1.5px solid var(--b);border-radius:12px;padding:6px 10px;min-height:44px;width:100%}
+.ln{display:flex;gap:8px;align-items:center;margin:6px 0}
+a{color:var(--r);font-weight:700}
+.bar{height:16px;border:1.5px solid var(--b);border-radius:10px;overflow:hidden;background:#fff}
+.bar i{display:block;height:100%;background:var(--g)}
+.sw{transform-origin:50% 0;animation:sw 3s ease-in-out infinite}
+@keyframes sw{50%{transform:rotate(7deg)}}
+.st{animation:st 3s ease-in-out infinite}
+@keyframes st{0%{opacity:0;transform:translateY(6px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-8px)}}
+.rp{animation:rp 4s ease-in-out infinite}
+@keyframes rp{50%{transform:translateX(10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="hero"><svg viewBox="0 0 360 170" role="img" aria-label="京都插畫：京都塔、清水寺、鴨川">
+<rect width="360" height="170" fill="#EAF3F6"/><circle cx="300" cy="32" r="16" fill="#F2B441"/>
+<path d="M0 108 L60 70 L120 108Z M90 108 L170 60 L250 108Z" fill="#2F7D6B"/>
+<rect x="58" y="52" width="8" height="56" fill="#fff" stroke="#23406B" stroke-width="1.5"/><ellipse cx="62" cy="52" rx="14" ry="7" fill="#fff" stroke="#23406B" stroke-width="1.5"/><path d="M62 45V28" stroke="#23406B" stroke-width="2"/>
+<g stroke="#23406B" stroke-width="1.5"><rect x="170" y="78" width="70" height="30" fill="#D9482F"/><path d="M162 78H248L205 62Z" fill="#23406B"/><rect x="190" y="52" width="30" height="10" fill="#D9482F"/><path d="M184 52H226L205 40Z" fill="#23406B"/></g>
+<g class="sw"><path d="M270 60V70" stroke="#23406B" stroke-width="2"/><ellipse cx="270" cy="82" rx="11" ry="14" fill="#D9482F" stroke="#23406B" stroke-width="1.5"/></g>
+<g class="sw" style="animation-delay:-1.5s"><path d="M310 60V72" stroke="#23406B" stroke-width="2"/><ellipse cx="310" cy="84" rx="10" ry="13" fill="#F2B441" stroke="#23406B" stroke-width="1.5"/></g>
+<rect y="108" width="360" height="62" fill="#7FB9D6"/>
+<g fill="none" stroke="#fff" stroke-width="2"><path class="rp" d="M20 126q15-6 30 0t30 0"/><path class="rp" style="animation-delay:-2s" d="M140 142q15-6 30 0t30 0"/><path class="rp" style="animation-delay:-1s" d="M250 124q15-6 30 0t30 0"/></g>
+<g stroke="#23406B" stroke-width="2" fill="none"><path class="st" d="M120 150q-6-8 0-14"/><path class="st" style="animation-delay:-1s" d="M130 150q-6-8 0-14"/></g><path d="M108 152h34l-4 12h-26Z" fill="#fff" stroke="#23406B" stroke-width="1.5"/>
+</svg></div>
+<h1 style="margin:10px 0 0;font-size:26px">京都旅遊手帳</h1>
+<p>2026/12/5 – 12/12・8 天 7 夜</p>
+<div id="cd"></div>
+<div id="nav"></div>
+<main>
+<section class="sec" id="s0"><div id="fl"></div><div id="tix"></div></section>
+<section class="sec" id="s1"><div class="days" id="dd"></div><div id="sum"></div><div id="dc"></div></section>
+<section class="sec" id="s2"><div id="ck"></div></section>
+<section class="sec" id="s3"><div id="inf"></div></section>
+</main>
+<script>
+// ===== 資料區：來源 2026京都.docx；標「待填」者為附件未提供 =====
+const F=[{h:'去程 12/6（日）',a:'桃園 TPE T2',b:'關西 KIX T1',z:-60,l:[['華航','CI156','08:05','11:35'],['長榮','BR132','08:20','11:55']],n:'行李 23kg／手提 7kg。爸爸需輪椅服務。兩班皆列於附件，請確認實際搭乘班次。'},
+{h:'回程 12/12（六）',a:'關西 KIX T1',b:'桃園 TPE T2',z:60,l:[['華航','CI157','12:45','15:00'],['長榮','BR131','12:55','15:05']],n:'行李 23kg／手提 7kg。爸爸需輪椅服務。兩班皆列於附件，請確認實際搭乘班次。'}];
+const H=[{n:'長榮桂冠酒店（台北）',a:'臺北市中山區松江路63號',q:'長榮桂冠酒店 台北',s:'—',w:'12/5 入住 1 晚｜電話 02-2501-9988'},
+{n:'MIMARU 京都河原町五条',a:'〒600-8118 京都市下京區 平井町17-1',q:'MIMARU Kyoto Kawaramachi Gojo',s:'清水五条駅',w:'12/6–12/9（3 晚）｜45㎡，5 張單人床，有洗衣機與小廚房'},
+{n:'京都站前大和 Roynet 酒店 Premier',a:'京都市下京區烏丸通七條下る東鹽小路町707-2',q:'Daiwa Roynet Hotel Kyoto-Ekimae Premier',s:'京都站（地下通道連接 Porta）',w:'12/9–12/12（3 晚）｜36㎡，2 張單人床；住宿稅另計'}];
+// k:s景點 f餐廳 b購物 n其他；[k,時間,名稱,說明,地圖關鍵字,前往方式,必去]
+const D=[
+{d:'12/5',w:'六',t:'台東→台北',h:0,x:null,r:'今天以火車移動，不需調整。',i:[['n','13:00','台鐵 421 台東→台北','抵達台北 16:52','台北車站','',0],['n','17:00','長榮桂冠酒店 入住','檢查護照、重要文件、錢包','長榮桂冠酒店 台北','🚕 Taxi｜台北車站→飯店',0]]},
+{d:'12/6',w:'日',t:'台北→京都',h:1,x:[19,11,73],r:'新京極、寺町京極、錦市場拱廊相連，下雨可一路逛。',i:[['n','04:40','Kkday 機場接送','前往桃園機場 T2','桃園國際機場第二航廈','',0],['n','08:05','飛往關西機場（CI156／BR132）','CI156 08:05→11:35；BR132 08:20→11:55（日本時間）。爸爸需輪椅服務','關西國際機場 第1航廈','',0],['n','12:30','Funliday 接機→MIMARU 放行李','','MIMARU Kyoto Kawaramachi Gojo','🚐 專車｜關西機場→飯店',0],['b','下午','新京極商店街','新京極藥品（便宜藥妝，只收現金）、蛸藥師堂、ASICS Walking、錦市場、田中鶏卵。錦市場多 17–18 時打烊','新京極商店街','🚕 Uber Taxi｜飯店→新京極',0],['n','晚上','回飯店','刷卡結帳務必選日圓','MIMARU Kyoto Kawaramachi Gojo','🚕 Uber Taxi',0]]},
+{d:'12/7',w:'一',t:'伏見稻荷・東福寺',h:1,x:[19,null,71],r:'縮短鳥居路線，午後改逛京都站 Porta 地下街。',i:[['s','07:00','伏見稻荷大社','07:00 抵達可拍空景。路線：千本鳥居→奧社奉拜所（有公廁）→神社口→本殿→樓門→大鳥居。鳥居右進左出','伏見稻荷大社','🚃 京阪本線 清水五条→伏見稻荷（東側出口）｜約25分',1],['f','午餐','伏見稲荷參道茶屋／祢ざめ家／はな家','豆皮壽司、豆皮烏龍麵','伏見稲荷参道茶屋','🚶 步行',0],['s','下午','東福寺','門票 ¥600×4，09:00–15:30。臥雲橋→通天橋→偃月橋','東福寺','🚃 京阪準急→鳥羽街道站｜約15分，或 JR 稻荷→奈良線→東福寺',1],['f','晚餐','蕎麥麵 手打ち たか橋','','蕎麦手打ち たか橋 京都','🚃 東福寺站→京阪本線→清水五條→飯店',0]]},
+{d:'12/8',w:'二',t:'清水寺',h:1,x:[18,9,50],r:'清水寺改縮短；午後改逛大丸京都與錦市場拱廊。',i:[['s','06:30','清水寺','門票 ¥500，06:00 開。三重塔→售票→本堂→地主神社→奧之院→音羽之瀧。禁用腳架與空拍機','清水寺','🚕 Taxi｜飯店→仁王門前',1],['s','上午','清水坂・三年坂・二年坂・八坂塔','看爸爸身體狀況慢慢走','八坂塔 法觀寺','🚶 步行｜清水坂→三年坂→二年坂→法觀寺',0],['s','上午','石塀小路・花見小路','私道勿進、勿攔拍舞妓','花見小路','🚶 步行',0],['f','13:00','敘敘苑 午間套餐（已預訂）','13:00（Jeyyu）／14:00（Peitzu）','游序亭 敘敘苑 京都','🚕 Taxi',0],['b','下午','大丸京都百貨・ASICS Walking','茅乃舍、HARBS；買鞋。先送爸爸回飯店','大丸京都店','🚕 Taxi',0],['n','晚上','買明天早餐','','MIMARU Kyoto Kawaramachi Gojo','',0]]},
+{d:'12/9',w:'三',t:'琉璃光院・貴船',h:2,x:[16,7,60],r:'包車不受雨影響；貴船石階濕滑，穿防滑鞋。',i:[['n','09:00','包車一日（09:00–19:00）','前一天確認各景點上下車地點','MIMARU Kyoto Kawaramachi Gojo','',0],['s','10:00','琉璃光院','門票 ¥2000×4。10:00 前抵達爭取第一批。二樓桌面倒影→一樓瑠璃之庭→抄經。禁用腳架、院內禁飲食','琉璃光院','🚐 包車｜飯店→琉璃光院',1],['f','午餐','貴船神社附近・京紫陽 ひろ文喫茶','','御土産処 京紫陽 ひろ文喫茶 貴船','🚐 包車',0],['s','下午','貴船神社 三社詣','本宮（水占卜 ¥200）→奧宮→結社。看能否開車到奧宮，再往下走到結社','貴船神社','🚐 包車',1],['s','傍晚','平安神宮','門票 ¥600，手冊標示至 17:00 關閉，請留意時間','平安神宮','🚐 包車',0],['f','19:00','漬け野菜 isoism（已預訂）','19:00×2＋19:15×2。注意：與包車 19:00 結束時間重疊，請確認','漬け野菜 isoism 京都','',0],['n','晚上','Daiwa Roynet Premier 入住','飯店附近逛：唐吉訶德、Yodobashi（現場退稅）','Daiwa Roynet Hotel Kyoto-Ekimae Premier','',0]]},
+{d:'12/10',w:'四',t:'嵐山',h:2,x:[17,7,55],r:'小火車有車廂；天龍寺殿內、嵐山大街店家可避雨。',i:[['n','08:03','京都站→JR 馬堀站','山陰本線普通（園部行）08:03→08:30，¥240×4','京都駅','🚃 JR 山陰本線｜京都→馬堀｜約27分',0],['s','09:30','嵯峨野小火車 2 號（3 號車廂 A–D）','亀岡駅 09:30→嵐山駅 09:56。套票已於台灣購買','トロッコ亀岡駅','🚶 馬堀站→トロッコ亀岡駅｜步行／Taxi 約10分',1],['s','上午','竹林之道・野宮神社','','嵐山 竹林の小徑','🚶 步行',1],['s','上午','天龍寺','門票 ¥500，08:30–17:00','天龍寺','🚶 步行',0],['f','午餐','嵯峨とうふ 稲 本店','','嵯峨とうふ 稲 本店','🚶 步行',0],['s','下午','嵐山大街・渡月橋・嵐山公園','過橋不回頭（非十三參拜時）','渡月橋','🚶 步行',0],['b','傍晚','京都站：德壽、小倉山莊、伊勢丹、AEON、Daikoku Drug','京都 Porta 滿 ¥5000 可退稅，退稅需到 B1 辦理','京都駅','🚃 JR 嵯峨嵐山→京都｜約15分，¥240',0]]},
+{d:'12/11',w:'五',t:'宇治',h:2,x:[14,7,62],r:'平等院鳳翔館、中村藤吉本店、通圓喫茶可多停留。',i:[['f','10:00','中村藤吉本店','10:00–17:00，可抽號碼牌。抹茶白玉湯圓','中村藤吉本店 宇治本店','🚃 JR 奈良線 京都站10號月台→宇治｜約30分，¥240',0],['s','上午','平等院','門票 ¥700，08:45–17:30。茶寮 FUKUCHA（最中餅、抹茶）、表參道買ますだ茶舗、能登椽 稲房安兼','平等院','🚶 表參道',1],['f','午餐','通圓本店','','通圓 宇治','🚶 步行',0],['s','下午','橘橋・宇治公園・朝霧橋・宇治上神社・宇治神社','兔子籤、回頭兔','宇治上神社','🚶 步行',0],['f','下午','MENYA INOICHI 拉麵・Mogu Mogu 麵包','','MENYA INOICHI 宇治','🚶 宇治橋→JR宇治站',0],['n','晚上','回飯店整理行李','宇治站→京都站9號月台約30分','Daiwa Roynet Hotel Kyoto-Ekimae Premier','🚃 JR 奈良線 宇治→京都',0]]},
+{d:'12/12',w:'六',t:'京都→台灣',h:2,x:[12,6,68],r:'機場日，不需調整。',i:[['n','07:00','Klook 機場接送','飯店門口等候','Daiwa Roynet Hotel Kyoto-Ekimae Premier','',0],['n','09:30','關西機場 T1：先海關確認再托運','到海關免稅機台刷護照（B島或E島前方藍色機台），綠燈可過。出境安檢後下到 3 樓領退稅現金。爸爸需輪椅服務','關西國際機場 第1航廈','🚐 Klook｜飯店→關西機場 T1',0],['n','12:45','飛往桃園（CI157／BR131）','CI157 12:45→15:00；BR131 12:55→15:05（台灣時間）','桃園國際機場第二航廈','',0],['n','16:00','Klook 桃園機場→台北車站','台鐵 436 台北 18:00→台東 22:05','台北車站','',0]]}];
+// 預付費用：[項目,新台幣,日圓]
+const PRE=[['住宿 長榮桂冠',6976,0],['住宿 MIMARU',20401,0],['住宿 Daiwa Roynet（現金，稅另計）',0,86995],['嵐山小火車套票×4',1040,0],['現場門票×4（東福寺、琉璃光院、天龍寺、平等院）',0,15200],['台鐵騰雲號 來回',9056,0],['包車 12/9',10877,0],['JR 嵐山、宇治往返',0,3840],['機票（易遊網）',76946,0],['機場接送 4 段',11186,0],['eSIM',1198,0],['保險 富邦公教旅平卡',5696,0]];
+const TODO=['完成 Visit Japan Web，入境與海關 QR 長截圖','列印住宿單、機票證明（過海關用）','列印嵐山小火車車票','前一天確認 12/9 包車上下車地點','確認敘敘苑（12/8）與 isoism（12/9）訂位','預約爸爸輪椅服務（去程、回程）','兌換日幣現金（預計帶 20 萬）','信用卡備妥，刷卡一律選日圓','確認 eSIM／漫遊設定'];
+const PACK=['護照、健保卡、證件照、護照影本','手機與相機充電器、行動電源、轉接頭','腳架（清水寺、琉璃光院禁用）','雨傘、輕便雨衣','防曬乳、保濕、口罩、帽子','溼紙巾、面紙、購物袋','常備藥品','保溫杯、環保筷','保險文件、行程表'];
+// ===== 程式 =====
+const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0');
+const mem={};const S={g(k,d){try{const v=localStorage.getItem(k);return v==null?(k in mem?mem[k]:d):JSON.parse(v)}catch(e){return k in mem?mem[k]:d}},s(k,v){mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const map=q=>`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}" target="_blank" rel="noopener">📍 地圖</a>`;
+const mins=t=>{const[a,b]=t.split(':');return +a*60+ +b};
+const NAV=[['🛫','總覽'],['🗓️','每日行程'],['✅','行前清單'],['🏨','住宿速查']];
+$('#nav').innerHTML=NAV.map((n,i)=>`<button class="btn" data-i="${i}"><span>${n[0]}</span>${n[1]}</button>`).join('');
+const BACK='<button class="btn back" onclick="scrollTo({top:0,behavior:\'smooth\'})">↑ 返回主選單</button>';
+document.querySelectorAll('.sec').forEach(s=>s.insertAdjacentHTML('beforeend',BACK));
+function show(i){document.querySelectorAll('#nav button').forEach((b,j)=>b.classList.toggle('on',i==j));document.querySelectorAll('.sec').forEach((s,j)=>s.classList.toggle('on',i==j));S.s('tab',i)}
+$('#nav').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+// 現在時間（可用 ?d=2026-12-08T10:00 測試）
+const q=new URLSearchParams(location.search).get('d');const now=q?new Date(q+':00+09:00'):new Date();
+const J=new Date(now.getTime()+9*36e5),idx=Math.floor((Date.UTC(J.getUTCFullYear(),J.getUTCMonth(),J.getUTCDate())-Date.UTC(2026,11,5))/864e5);
+function cd(){const st=Date.parse('2026-12-05T13:00:00+08:00');let h;
+if(now<st){const m=Math.floor((st-now)/6e4);h=`距離出發（12/5 台東啟程）<br><b>${Math.floor(m/1440)}</b> 天 <b>${Math.floor(m%1440/60)}</b> 小時`}
+else if(idx>7)h='旅程結束，歡迎回家！';
+else{const d=D[idx],cur=J.getUTCHours()*60+J.getUTCMinutes();let nx=d.i.find(x=>/^\d\d:\d\d$/.test(x[1])&&mins(x[1])>cur)||d.i.find(x=>!/^\d\d:/.test(x[1]));
+h=`旅程第 <b>${idx+1}</b> 天・${d.d}（${d.w}）${d.t}<br>下一站：${nx?nx[1]+' '+nx[2]:'明天見'}`}
+$('#cd').innerHTML=h}
+cd();
+// 總覽
+const dur=(l,z)=>{const m=mins(l[3])-mins(l[2])+z;return Math.floor(m/60)+' 小時 '+m%60+' 分'};
+$('#fl').innerHTML=F.map(f=>`<div class="c bp"><h3>${f.h}</h3>`+f.l.map(l=>`<div class="row"><div><div class="big">${l[1]}</div>${l[0]}</div><div style="text-align:right">${l[2]} ${f.a.split(' ')[0]}（${f.z<0?'台灣':'日本'}時間）<br>${l[3]} ${f.b.split(' ')[0]}（${f.z<0?'日本':'台灣'}時間）<br>飛行約 ${dur(l,f.z)}</div></div>`).join('')+`<p>${f.a} → ${f.b}</p><p>${f.n}</p></div>`).join('')+'<p>日本比台灣快 1 小時；飛行時間已扣除時差。</p>';
+// 每日行程
+let cur=idx>=0&&idx<8?idx:0,rain=false;
+const wi=r=>r>=60?'🌧️':r>=50?'⛅':'☀️',wear=l=>l==null?'薄外套＋洋蔥式穿搭':l<=7?'羽絨外套、發熱衣、圍巾手套':l<=11?'厚外套、發熱衣、圍巾':'薄外套＋洋蔥式穿搭';
+function days(){$('#dd').innerHTML=D.map((d,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${d.d}（${d.w}）<br>第${i+1}天</button>`).join('')}
+$('#dd').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;day()}};
+let open_=false;
+function day(){days();const d=D[cur],h=H[d.h],x=d.x;
+$('#sum').innerHTML=`<div class="c"><div onclick="open_=!open_;day()" style="cursor:pointer">${x?wi(x[2])+' '+(x[1]??'?')+'–'+x[0]+'℃':'🌤️ 台灣當地天氣'}｜🏨 ${h.n}${open_?'':' ▾'}</div>`+(open_?`<p>${x?'降雨機率 '+x[2]+'%｜'+wear(x[1])+(x[1]==null?'（低溫資料待確認）':''):'以出發前預報為準'}</p><p>${h.a}</p><p>鄰近車站：${h.s}</p>${map(h.q)}`:'')+`</div>`;
+let o=`<div class="ln"><button class="btn ${rain?'':'on'}" onclick="rain=false;day()">☀️ 晴天</button><button class="btn ${rain?'on':''}" onclick="rain=true;day()">☔ 雨天方案</button></div>`;
+if(rain)o+=`<div class="c k-n"><b>雨天方案</b><br>${d.r}</div>`;
+d.i.forEach((it,j)=>{const k='c'+cur+'-'+j,ck=S.g(k,0);
+if(it[5])o+=`<div class="tr">${it[5]}</div>`;
+o+=`<div class="c it k-${it[0]}" style="--i:${j}"><label><input type="checkbox" ${ck?'checked':''} onchange="S.s('${k}',this.checked?1:0)"> <span class="tm">${it[1]}</span> <b>${it[2]}</b></label> ${it[6]?'<span class="tag">必去</span>':''}<p>${it[3]}</p>${map(it[4])}</div>`});
+const E=S.g('e'+cur,[]),rate=S.g('rate',0.21),sub=E.reduce((a,b)=>a+b[0],0);
+o+=`<div class="c"><h3>今日花費</h3><div class="ln"><input id="ey" type="number" inputmode="numeric" placeholder="日圓"><input id="en" type="text" placeholder="項目"><button class="btn" onclick="addE()">新增</button></div>`+E.map((e,j)=>`<div class="ln"><span style="flex:1">${e[1]||'花費'} ¥${e[0].toLocaleString()}</span><button class="btn" onclick="delE(${j})">刪除</button></div>`).join('')+`<p>小計 ¥${sub.toLocaleString()} ≈ NT$${Math.round(sub*rate).toLocaleString()}</p><div class="ln">匯率 <input type="number" step="0.001" value="${rate}" onchange="S.s('rate',+this.value||0.21);day()"></div><p>預設 0.21（參考台灣銀行 11/17 日圓賣出價 0.208–0.210，請依實際換匯調整）</p></div>`;
+$('#dc').innerHTML=o}
+function addE(){const v=+$('#ey').value;if(!v)return;const E=S.g('e'+cur,[]);E.push([v,$('#en').value]);S.s('e'+cur,E);day()}
+function delE(j){const E=S.g('e'+cur,[]);E.splice(j,1);S.s('e'+cur,E);day()}
+// 清單
+function ck(){const L=[['todo','行前待辦',TODO],['pack','行李準備',PACK]];let tot=0,dn=0,o='';
+L.forEach(([id,t,base])=>{const A=S.g(id,base.map(x=>[x,0]));tot+=A.length;dn+=A.filter(a=>a[1]).length;
+o+=`<div class="c"><h3>${t}</h3>`+A.map((a,i)=>`<div class="ln"><label style="flex:1"><input type="checkbox" ${a[1]?'checked':''} onchange="tg('${id}',${i})"> ${a[0]}</label><button class="btn" onclick="rm('${id}',${i})">刪除</button></div>`).join('')+`<div class="ln"><input type="text" id="n-${id}" placeholder="新增項目"><button class="btn" onclick="ad('${id}')">新增</button></div></div>`});
+$('#ck').innerHTML=`<div class="c"><b>準備進度 ${dn}／${tot}</b><div class="bar"><i style="width:${tot?dn/tot*100:0}%"></i></div></div>`+o}
+const base=id=>(id=='todo'?TODO:PACK).map(x=>[x,0]);
+function tg(id,i){const A=S.g(id,base(id));A[i][1]=A[i][1]?0:1;S.s(id,A);ck()}
+function rm(id,i){const A=S.g(id,base(id));A.splice(i,1);S.s(id,A);ck()}
+function ad(id){const v=$('#n-'+id).value.trim();if(!v)return;const A=S.g(id,base(id));A.push([v,0]);S.s(id,A);ck()}
+// 住宿與資訊
+function inf(){const rate=S.g('rate',0.21);let n=0,y=0;PRE.forEach(p=>{n+=p[1];y+=p[2]});let ly=0;D.forEach((d,i)=>S.g('e'+i,[]).forEach(e=>ly+=e[0]));
+const tot=Math.round(n+(y+ly)*rate);
+$('#inf').innerHTML=H.map(h=>`<div class="c k-n"><h3>${h.n}</h3><p>${h.a}</p><p>${h.w}</p><p>最近車站：${h.s}｜入住／退房時間：待填｜訂房編號：待填</p>${map(h.q)}</div>`).join('')
++`<div class="c"><h3>🆘 緊急聯絡</h3><p>警察 <a href="tel:110">110</a>｜消防・救護 <a href="tel:119">119</a></p><p>駐大阪辦事處 <a href="tel:+81662278623">+81-6-6227-8623</a>（手機 +81-90-8794-4568）</p><p>外交部 24 小時急難救助（日本境內）：<a href="tel:001010800088508850">001-010-800-0885-0885</a></p></div>
+<div class="c"><h3>🍽️ 訂位與保險</h3><p>12/8 敘敘苑 午餐（已預訂）｜12/9 isoism 19:00×2、19:15×2（已預訂）｜訂位編號：待填</p><p>富邦產險 公教旅平卡｜保單號碼：待填</p></div>
+<div class="c k-b"><h3>🛍️ 伴手禮與退稅</h3><p>京都站：Porta、伊勢丹、AEON（Porta 滿 ¥5000 退稅，到 B1 辦理）</p><p>新京極・錦市場：藥妝（現金）、漬物、田中鶏卵</p><p>清水坂：七味家、西利漬物｜祇園・河原町：八橋</p><p>嵐山：德壽、小倉山莊｜宇治：抹茶、Mogu Mogu 麵包</p><p>退稅仍須在機場海關確認，未確認會從擔保信用卡扣款。</p></div>
+<div class="c"><h3>💰 預算總覽</h3>`+PRE.map(p=>`<p>${p[0]}：${p[1]?'NT$'+p[1].toLocaleString():''}${p[2]?' ¥'+p[2].toLocaleString():''}</p>`).join('')+`<p>每日記帳合計：¥${ly.toLocaleString()}</p><p class="big">約 NT$${tot.toLocaleString()}</p><p>以匯率 ${rate} 換算；機票為 2 筆合計，未含購物伴手禮。</p></div>`}
+inf();
+// 切換頁籤時更新
+const _show=show;show=function(i){_show(i);if(i==2)ck();if(i==3)inf()};
+day();ck();show(S.g('tab',0)|0);
+</script></body></html>
